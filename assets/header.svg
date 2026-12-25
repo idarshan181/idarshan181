@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Darshan Patel, Head of Technology at Focus FS</title>
+  <desc id="desc">I lead AI-driven industrial safety platforms for enterprise customers on Azure.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111A2E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1E2A44" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.4" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="gridmask"><rect x="640" width="560" height="340" fill="url(#fade)"/></mask>
+    <clipPath id="card"><rect width="1200" height="340" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect x="640" width="560" height="340" fill="url(#grid)" opacity="0.7" mask="url(#gridmask)"/>
+
+    <!-- network motif: platform serving many tenants -->
+    <g stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5">
+      <line x1="980" y1="170" x2="880" y2="90"/>
+      <line x1="980" y1="170" x2="1090" y2="80"/>
+      <line x1="980" y1="170" x2="860" y2="230"/>
+      <line x1="980" y1="170" x2="1110" y2="210"/>
+      <line x1="980" y1="170" x2="990" y2="285"/>
+      <line x1="880" y1="90" x2="1090" y2="80"/>
+      <line x1="860" y1="230" x2="990" y2="285"/>
+      <line x1="1110" y1="210" x2="990" y2="285"/>
+    </g>
+    <circle cx="980" cy="170" r="30" fill="#0B1220" stroke="url(#accent)" stroke-width="3"/>
+    <circle cx="980" cy="170" r="9" fill="#34D399"/>
+    <g fill="#0B1220" stroke="#38BDF8" stroke-width="2">
+      <circle cx="880" cy="90" r="10"/>
+      <circle cx="1090" cy="80" r="12"/>
+      <circle cx="860" cy="230" r="11"/>
+      <circle cx="1110" cy="210" r="10"/>
+      <circle cx="990" cy="285" r="9"/>
+    </g>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="64" y="92" font-size="20" font-weight="600" fill="#38BDF8">Head of Technology · Focus FS</text>
+      <text x="64" y="158" font-size="64" font-weight="700" fill="#F8FAFC">Darshan Patel</text>
+      <text x="64" y="204" font-size="22" fill="#94A3B8">I lead AI-driven industrial safety platforms</text>
+      <text x="64" y="234" font-size="22" fill="#94A3B8">for enterprise customers on Azure.</text>
+
+      <g font-size="15" font-weight="500" fill="#CBD5E1" text-anchor="middle">
+        <rect x="64" y="266" width="196" height="34" rx="17" fill="#16213A" stroke="#26365A"/>
+        <text x="162" y="288">Technical leadership</text>
+        <rect x="272" y="266" width="116" height="34" rx="17" fill="#16213A" stroke="#26365A"/>
+        <text x="330" y="288">Applied AI</text>
+        <rect x="400" y="266" width="182" height="34" rx="17" fill="#16213A" stroke="#26365A"/>
+        <text x="491" y="288">Cloud architecture</text>
+        <rect x="594" y="266" width="112" height="34" rx="17" fill="#16213A" stroke="#26365A"/>
+        <text x="650" y="288">Full-stack</text>
+      </g>
+    </g>
+  </g>
+</svg>
